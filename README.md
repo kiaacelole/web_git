@@ -6,3 +6,4 @@ Latihan penggunaan Git dasar menggunakan Visual Studio Code.
 - `index.html`
 - `index.css`
 - `README.md`
+Latihan branch test dan pull request.
